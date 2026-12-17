@@ -43,6 +43,12 @@ def check_entry(text):
     return text
 
 
+def spoken_seconds(text, words_per_minute=150):
+    """Estimate how long the excuse takes to say to a manager."""
+    words = len(text.split())
+    return round(words / words_per_minute * 60, 1)
+
+
 def destination():
     """Resolve where entry.txt belongs, honouring the runner override."""
     folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
@@ -56,7 +62,8 @@ def main():
     path.write_text(entry + "\n", encoding="utf-8")
     print(
         f"characters={len(entry)} delay={delay_minutes(entry)}min "
-        f"words={len(entry.split())} path={path}"
+        f"words={len(entry.split())} spoken={spoken_seconds(entry)}s "
+        f"path={path}"
     )
 
 
