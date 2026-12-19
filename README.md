@@ -1,4 +1,4 @@
-# 27 Minutes, One Vanished Watch, Applause at 8:31: I Was the Finale
+# 27 Minutes, One Fridge Handcuff, 11 Fruit Snacks: Toddler Negotiated My Release
 
 [![make.fun · u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/Muspinku/makefun-funniest-excuse-late-dec17/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/leaderboard)
@@ -6,14 +6,14 @@
 
 Entry for the make.fun bounty
 [One Line: The Funniest Excuse for Being Late to Work](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf):
-a tiny Python program that writes one excuse (132 characters, inside
+a tiny Python program that writes one excuse (139 characters, inside
 the 140-character gate) to `/output/entry.txt`.
 
-The excuse carries its own evidence: a street magician borrows the
-narrator's watch at 8:04, makes it vanish, and returns it at 8:31 to
-applause — a twenty-seven-minute delay proved by the two timestamps,
-with the punchline saved for the last clause. No dead alarms, no
-traffic, no cat.
+The excuse carries its own evidence: a toddler handcuffs the narrator
+to the fridge at 8:07, hides the key in his sock, and negotiates the
+release for 11 fruit snacks at 8:34 — a twenty-seven-minute delay
+proved by the two timestamps, with the ransom as the punchline.
+Domestic, visual, harmless. No dead alarms, no traffic, no cat.
 
 ## Layout
 
